@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+langchain==0.1.20
+langchain-community
+langchain-groq
+deep-translator
+SpeechRecognition
+gTTS
+pya
+numpy
+uuid
