@@ -59,7 +59,7 @@ Supports multiple AI personalities:
 
 ---
 
-# ⚙️ Installation
+# Installation
 
 ## Install Dependencies
 
@@ -113,7 +113,3 @@ streamlit run app.py
 7. Chat history is saved
 
 ---
-
-# 📜 License
-
-This project is licensed under the MIT License.
